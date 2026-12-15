@@ -1,0 +1,15 @@
+
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+sqlalchemy
+psycopg2-binary
+pgvector
+sentence-transformers
+torch
+transformers
+openai
+httpx
+requests
+psycopg[binary]

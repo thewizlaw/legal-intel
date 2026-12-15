@@ -1,0 +1,150 @@
+[
+  {
+    "id": 1,
+    "query": "Someone stole my mobile phone from my pocket while I was travelling on a bus.",
+    "primary_section": 303,
+    "relevant_sections": [
+      303,
+      305
+    ]
+  },
+  {
+    "id": 2,
+    "query": "A person suddenly grabbed my phone from my hand and ran away.",
+    "primary_section": 304,
+    "relevant_sections": [
+      304
+    ]
+  },
+  {
+    "id": 3,
+    "query": "Someone stole jewellery from inside my house while I was away.",
+    "primary_section": 305,
+    "relevant_sections": [
+      305
+    ]
+  },
+  {
+    "id": 4,
+    "query": "A person prepared a weapon so that they could hurt me if I resisted while they were stealing my property.",
+    "primary_section": 307,
+    "relevant_sections": [
+      307
+    ]
+  },
+  {
+    "id": 5,
+    "query": "Someone threatened to injure me unless I gave them money.",
+    "primary_section": 308,
+    "relevant_sections": [
+      308
+    ]
+  },
+  {
+    "id": 6,
+    "query": "Someone pointed a knife at me, threatened me with immediate harm, and took my wallet.",
+    "primary_section": 309,
+    "relevant_sections": [
+      309
+    ]
+  },
+  {
+    "id": 7,
+    "query": "I gave my laptop to someone to keep safely, but they dishonestly sold it and kept the money.",
+    "primary_section": 316,
+    "relevant_sections": [
+      316
+    ]
+  },
+  {
+    "id": 8,
+    "query": "A person deceived me and dishonestly induced me to hand over my money.",
+    "primary_section": 318,
+    "relevant_sections": [
+      318
+    ]
+  },
+  {
+    "id": 9,
+    "query": "Someone created a false document dishonestly to make it appear that another person had authorized it.",
+    "primary_section": 335,
+    "relevant_sections": [
+      335,
+      336
+    ]
+  },
+  {
+    "id": 10,
+    "query": "Someone forged a document in order to deceive another person.",
+    "primary_section": 336,
+    "relevant_sections": [
+      335,
+      336
+    ]
+  },
+  {
+    "id": 11,
+    "query": "Someone threatened me with injury to my reputation to make me do something I was not legally required to do.",
+    "primary_section": 351,
+    "relevant_sections": [
+      351
+    ]
+  },
+  {
+    "id": 12,
+    "query": "A person intentionally caused someone's death.",
+    "primary_section": 101,
+    "relevant_sections": [
+      101
+    ]
+  },
+  {
+    "id": 13,
+    "query": "Someone attacked another person with the intention of killing them, but the victim survived.",
+    "primary_section": 109,
+    "relevant_sections": [
+      109
+    ]
+  },
+  {
+    "id": 14,
+    "query": "Someone stabbed another person with a knife and caused bodily injury.",
+    "primary_section": 118,
+    "relevant_sections": [
+      118
+    ]
+  },
+  {
+    "id": 15,
+    "query": "Someone assaulted a woman intending to outrage her modesty.",
+    "primary_section": 74,
+    "relevant_sections": [
+      74
+    ]
+  },
+  {
+    "id": 16,
+    "query": "Someone used force against a woman intending to remove her clothes and make her naked.",
+    "primary_section": 76,
+    "relevant_sections": [
+      76
+    ]
+  },
+  {
+    "id": 17,
+    "query": "A group repeatedly committed thefts together as a gang.",
+    "primary_section": 112,
+    "relevant_sections": [
+      112,
+      111
+    ]
+  },
+  {
+    "id": 18,
+    "query": "A group acting as an organised syndicate repeatedly committed serious crimes to obtain financial benefit.",
+    "primary_section": 111,
+    "relevant_sections": [
+      111
+    ]
+  }
+]

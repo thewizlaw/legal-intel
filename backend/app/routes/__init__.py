@@ -1,0 +1,1 @@
+from .bns_route import router as bns_router
