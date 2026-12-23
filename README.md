@@ -219,3 +219,5 @@ The API currently reports `retrieval.candidate_count` from the requested `candid
 ## License
 
 No repository license file was identified during inspection. Add an explicit license before inviting public reuse or contributions.
+
+<!-- Documentation maintenance: README reviewed on 2026-12-23. -->
